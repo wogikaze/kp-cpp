@@ -1,0 +1,10 @@
+{
+    "task": {
+        "program": [["main.cpp", "src/{tasklabel}.cpp"]],
+        "submit": "src/{tasklabel}.cpp",
+        "testdir": "tests/{tasklabel}"
+    },
+    "contest": {
+        "static": []
+    }
+}
